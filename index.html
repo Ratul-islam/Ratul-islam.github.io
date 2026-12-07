@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ratul Islam — Full-stack developer and competitive programmer</title>
+  <meta name="description" content="Ratul Islam: MERN stack developer and competitive programmer studying CSE at Daffodil International University. ICPC Asia Regional 2026, NASA Space Apps 2026 Global Nominee, lead developer of DIU Smart AI Proctor.">
+  <meta name="theme-color" content="#0A1128">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230A1128'/%3E%3Cpath d='M9 22L16 10L23 20' stroke='%239EE7FF' stroke-width='1.6' fill='none'/%3E%3Ccircle cx='9' cy='22' r='3' fill='%23FFB547'/%3E%3Ccircle cx='16' cy='10' r='3' fill='%23FFB547'/%3E%3Ccircle cx='23' cy='20' r='3' fill='%239EE7FF'/%3E%3C/svg%3E">
+  <script>document.documentElement.classList.add('js')</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <canvas id="scene" aria-hidden="true"></canvas>
+  <div id="labels" aria-hidden="true"></div>
+  <svg id="wire" aria-hidden="true"><line x1="0" y1="0" x2="0" y2="0"/><circle r="9" cx="0" cy="0"/></svg>
+
+  <header class="top">
+    <a class="brand" href="#top">
+      <svg class="glyph" viewBox="0 0 28 28" aria-hidden="true">
+        <path d="M6.5 19.5L14 7.5L21.5 17"/>
+        <circle class="g1" cx="6.5" cy="19.5" r="2.7"/>
+        <circle class="g2" cx="14" cy="7.5" r="2.7"/>
+        <circle class="g3" cx="21.5" cy="17" r="2.7"/>
+      </svg>
+      <span>Ratul Islam</span>
+    </a>
+    <nav class="trail" aria-label="Main">
+      <ol>
+        <li><a href="#about" data-from="about" data-to="about"><i></i>About</a></li>
+        <li><a href="#showcase" data-from="showcase" data-to="icpc"><i></i>Journey</a></li>
+        <li><a href="#experience" data-from="experience" data-to="skills"><i></i>Experience</a></li>
+        <li class="trail-cta"><a href="#contact" data-from="contact" data-to="contact">Get in touch</a></li>
+      </ol>
+    </nav>
+  </header>
+
+  <nav class="rail" aria-label="Sections"></nav>
+
+  <main>
+    <!-- ============ hero ============ -->
+    <section class="step hero" id="top" data-label="Start">
+      <div class="hero-copy">
+        <h1 aria-label="Ratul Islam"><span class="line">Ratul</span><span class="line">Islam</span></h1>
+        <p class="intro reveal">Full-stack developer and competitive programmer. I build web apps with the MERN stack and AI tools with RAG, and I study computer science at Daffodil International University in Dhaka.</p>
+        <ul class="now reveal">
+          <li>Qualified for the ICPC Asia Regional 2026</li>
+          <li>Global Nominee, NASA Space Apps Challenge 2026</li>
+          <li>Lead developer of DIU Smart AI Proctor, Champion of DIU’s Agentic AI Excellence Awards 2025</li>
+          <li>Champion of FSIT, DIU Project Showcasing Competition 2024</li>
+        </ul>
+        <p class="hint reveal">Scroll to follow the path. Click any point of light to run a breadth-first search from it.</p>
+      </div>
+    </section>
+
+    <!-- ============ about ============ -->
+    <section class="step" id="about" data-side="left" data-label="About" data-node="About me">
+      <article class="panel panel-wide">
+        <span class="port"></span>
+        <div class="about-head">
+          <figure class="portrait"><img src="assets/photos/portrait.jpg" alt="Portrait of Ratul Islam" width="560" height="700" loading="lazy" decoding="async"></figure>
+          <div>
+            <p class="when">About me</p>
+            <h2>I write code that ships, and code that has to run in under a second</h2>
+          </div>
+        </div>
+        <p>I’m a full-stack developer working mostly with MongoDB, Express, React and Node.js. I started freelancing in 2020 as a graphic designer, moved into web development on Fiverr and Upwork, and now build web and AI products for clients and for my university.</p>
+        <p>Alongside that I compete. Contests like ICPC train the part of me that cares about the fastest correct answer, and hackathons train the part that has to ship something useful by morning.</p>
+        <dl class="facts">
+          <div><dt>Based in</dt><dd>Dhaka, Bangladesh</dd></div>
+          <div><dt>Studying</dt><dd>B.Sc. in Computer Science and Engineering, Daffodil International University, 2024–2028</dd></div>
+          <div><dt>Before that</dt><dd>Diploma in Computer Science, BCMC College of Engineering and Technology, 2019–2023</dd></div>
+          <div><dt>Languages</dt><dd>Bangla (native), English (professional)</dd></div>
+        </dl>
+      </article>
+    </section>
+
+    <!-- ============ milestones ============ -->
+    <section class="step" id="showcase" data-side="right" data-label="Project Showcase 2024" data-node="FSIT Champion 2024">
+      <article class="panel">
+        <span class="port"></span>
+        <p class="when"><time datetime="2024-11-23">November 2024</time></p>
+        <h2>Champion of FSIT at DIU Project Showcasing Competition 2024</h2>
+        <p class="org">Organised by DIU’s Faculty of Graduate Studies</p>
+        <p>In my first semester, our team’s project was named champion of the Faculty of Science and Information Technology, winning a 25,000 BDT prize.</p>
+        <div class="photos" data-set="showcase"></div>
+      </article>
+    </section>
+
+    <section class="step" id="takeoff" data-side="left" data-label="DIU Take Off" data-node="8th, Take Off 2024">
+      <article class="panel">
+        <span class="port"></span>
+        <p class="when"><time>Fall 2024</time></p>
+        <h2>8th place at DIU Take Off Programming Contest</h2>
+        <p class="org">Hosted by DIU Computer &amp; Programming Club</p>
+        <p>Take Off is DIU’s programming contest for newer programmers. A few months into my CSE degree, it became my first big result in competitive programming.</p>
+        <div class="photos" data-set="takeoff"></div>
+      </article>
+    </section>
+
+    <section class="step" id="hackathon" data-side="right" data-label="AI Hackathon 2025" data-node="AI Hackathon finalist">
+      <article class="panel">
+        <span class="port"></span>
+        <p class="when"><time datetime="2025-05">May 2025</time></p>
+        <h2>Finalist in EdTech with AI at AI Hackathon 2025</h2>
+        <p class="org">Bangladesh Brand Forum with BRAC Business School, at BRAC University</p>
+        <p>Our team was one of five selected in the EdTech with AI category. That earned us a place at the two-day boot camp and final showcase at BRAC University, with mentoring from industry experts before we presented our solution.</p>
+        <div class="photos" data-set="brac"></div>
+      </article>
+    </section>
+
+    <section class="step" id="proctor" data-side="left" data-label="Smart AI Proctor" data-node="DIU Smart AI Proctor">
+      <article class="panel panel-wide panel-project">
+        <span class="port"></span>
+        <p class="when live"><span class="pulse"></span><span>Live at DIU since <time datetime="2025-08-11">August 11, 2025</time></span></p>
+        <h2>DIU Smart AI Proctor</h2>
+        <p class="org">What DIU calls Bangladesh’s first AI-powered proctorial service</p>
+        <p>A 24/7 assistant for the university’s proctor office. Students ask in Bangla or English and get pointed to the right solution, instead of going from office to office. I was the lead developer, working with DIU’s Proctorial Team and DIU IT.</p>
+        <ul class="features">
+          <li><strong>Always on</strong> Answers student questions at any hour, in Bangla and English.</li>
+          <li><strong>Reports</strong> Takes complaints and misconduct reports, and shares the documents students need.</li>
+          <li><strong>Routing</strong> Schedules meetings and sends urgent cases straight to university officials.</li>
+          <li><strong>Privacy</strong> Passes sensitive details only to authorised officials, with an admin dashboard for monitoring.</li>
+        </ul>
+        <p class="note">Before launch, it was named Champion of DIU’s Agentic AI Excellence Awards 2025, out of 17 projects. It now sits alongside AI Professor and AI Registrar in DIU’s campus AI ecosystem.</p>
+        <div class="proctor-foot">
+          <div class="photos" data-set="proctor"></div>
+          <a class="more" href="https://www.facebook.com/daffodilvarsity.edu.bd/posts/1192440376249914/" target="_blank" rel="noopener">Read DIU’s launch announcement</a>
+        </div>
+      </article>
+    </section>
+
+    <section class="step" id="nasa2025" data-side="right" data-label="Space Apps 2025" data-node="Space Apps 2025">
+      <article class="panel">
+        <span class="port"></span>
+        <p class="when"><time>2025</time></p>
+        <h2>2nd runner-up at NASA Space Apps Challenge, Barishal</h2>
+        <p class="org">NASA International Space Apps Challenge 2025, organised in Bangladesh by BASIS</p>
+        <p>Space Apps is NASA’s yearly global hackathon, where teams build solutions to real problems using NASA’s open data. Our team took home the 2nd runner-up trophy at the Barishal division event.</p>
+        <div class="photos" data-set="nasa2025"></div>
+      </article>
+    </section>
+
+    <section class="step" id="nasa2026" data-side="left" data-label="Global Nominee 2026" data-node="Global Nominee 2026">
+      <article class="panel">
+        <span class="port"></span>
+        <p class="when"><time>2026</time></p>
+        <h2>Global Nominee at NASA Space Apps Challenge</h2>
+        <p class="org">Team Shunno, Khulna, Bangladesh</p>
+        <p>A year later we came back as team Shunno and took on <em>Field Shift: Adapting Farms with NASA Data</em>. Our project was named a Global Nominee, one of the few projects each local event sends forward to NASA’s global judging.</p>
+        <div class="photos" data-set="nasa2026"></div>
+      </article>
+    </section>
+
+    <section class="step" id="icpc" data-side="right" data-label="ICPC Regional 2026" data-node="ICPC Regional 2026">
+      <article class="panel">
+        <span class="port"></span>
+        <p class="when"><time>2026</time></p>
+        <h2>Qualified for the ICPC Asia Regional</h2>
+        <p class="org">Team DIU_AlmostThere, coached by Jotirmoy Roy</p>
+        <p>ICPC is the oldest and largest programming contest for university students. Out of a field of around 11,000 teams, ours earned a performance-based slot at the regional contest.</p>
+        <div class="photos" data-set="icpc"></div>
+      </article>
+    </section>
+
+    <!-- ============ experience ============ -->
+    <section class="step" id="experience" data-side="left" data-label="Experience" data-node="Experience">
+      <article class="panel panel-wide">
+        <span class="port"></span>
+        <p class="when">Experience</p>
+        <h2>Six years of building for real clients</h2>
+        <ol class="timeline">
+          <li>
+            <p class="t-when"><time>Aug 2023</time> to <time>Jan 2024</time></p>
+            <h3>Web developer, Winky Tech</h3>
+            <p>Dhaka, Bangladesh</p>
+          </li>
+          <li class="now">
+            <p class="t-when"><time>Jan 2023</time> to now</p>
+            <h3>Website developer, Upwork</h3>
+            <p>Front-end builds in HTML and CSS, plus SEO work so client sites get found.</p>
+          </li>
+          <li class="now">
+            <p class="t-when"><time>Sep 2022</time> to now</p>
+            <h3>Website developer, Fiverr</h3>
+            <p>Front-end sites in HTML, CSS and JavaScript, especially ones with animation and interaction.</p>
+          </li>
+          <li>
+            <p class="t-when"><time>Oct 2020</time> to <time>Dec 2021</time></p>
+            <h3>Graphic designer, Fiverr</h3>
+            <p>Logos, photo retouching, vector conversion and book design.</p>
+          </li>
+        </ol>
+      </article>
+    </section>
+
+    <!-- ============ skills ============ -->
+    <section class="step" id="skills" data-side="right" data-label="Skills" data-node="Skills">
+      <article class="panel panel-wide">
+        <span class="port"></span>
+        <p class="when">Skills</p>
+        <h2>What I work with</h2>
+        <div class="skillset">
+          <div>
+            <h3>Web</h3>
+            <ul class="chips">
+              <li>JavaScript</li><li>React</li><li>Node.js</li><li>Express</li><li>MongoDB</li><li>HTML &amp; CSS</li><li>REST APIs</li><li>Single-page apps</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Cloud &amp; DevOps</h3>
+            <ul class="chips">
+              <li>Docker</li><li>Docker Compose</li><li>Containers</li><li>CI/CD pipelines</li><li>Linux servers</li><li>Cloud deployment</li><li>Git &amp; GitHub</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Mobile</h3>
+            <ul class="chips">
+              <li>React Native</li><li>Android app development</li>
+            </ul>
+          </div>
+          <div>
+            <h3>AI</h3>
+            <ul class="chips">
+              <li>Machine learning</li><li>RAG</li><li>Flask</li><li>Chatbots</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Problem solving</h3>
+            <ul class="chips">
+              <li>Algorithms</li><li>Data structures</li><li>Competitive programming</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Also</h3>
+            <ul class="chips">
+              <li>SEO</li><li>Performance optimisation</li><li>UI animation</li><li>Graphic design</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- ============ contact ============ -->
+    <section class="step contact" id="contact" data-label="Contact">
+      <div class="contact-copy">
+        <h2>Get in touch</h2>
+        <p>Need a web app built, a teammate for the next contest, or someone to turn your AI idea into a product? Reach me here.</p>
+        <ul class="links">
+          <li><a href="mailto:is.ratul.dev@gmail.com"><span class="k">Email</span><span class="v">is.ratul.dev@gmail.com</span></a></li>
+          <li><a href="https://github.com/Ratul-islam" target="_blank" rel="noopener"><span class="k">GitHub</span><span class="v">github.com/Ratul-islam</span></a></li>
+          <li><a href="https://www.linkedin.com/in/dev-ratul-islam/" target="_blank" rel="noopener"><span class="k">LinkedIn</span><span class="v">linkedin.com/in/dev-ratul-islam</span></a></li>
+        </ul>
+      </div>
+      <footer class="foot">© <span id="year">2026</span> Ratul Islam</footer>
+    </section>
+  </main>
+
+  <dialog id="lightbox" aria-label="Photo viewer">
+    <figure>
+      <img id="lb-img" alt="">
+      <figcaption id="lb-cap"></figcaption>
+    </figure>
+    <button class="lb-btn lb-prev" type="button" aria-label="Previous photo"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button class="lb-btn lb-next" type="button" aria-label="Next photo"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+    <button class="lb-btn lb-close" type="button" aria-label="Close photo viewer"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </dialog>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
